@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 800" role="img" aria-labelledby="title description">
+  <title id="title">Professional photograph placeholder</title>
+  <desc id="description">An abstract academic blueprint illustration with instructions to add a professional portrait.</desc>
+  <rect width="680" height="800" fill="#163652"/>
+  <g fill="none" stroke="#d4a853" stroke-opacity=".38">
+    <path d="M80 0v800M170 0v800M260 0v800M350 0v800M440 0v800M530 0v800M620 0v800"/>
+    <path d="M0 80h680M0 170h680M0 260h680M0 350h680M0 440h680M0 530h680M0 620h680M0 710h680"/>
+    <circle cx="340" cy="315" r="155"/>
+    <circle cx="340" cy="315" r="125"/>
+    <path d="M90 680h500M145 645h390"/>
+  </g>
+  <g fill="#d4a853">
+    <circle cx="340" cy="275" r="48" opacity=".8"/>
+    <path d="M235 430c10-64 50-100 105-100s95 36 105 100v35H235z" opacity=".8"/>
+  </g>
+  <rect x="123" y="648" width="434" height="64" fill="#102a43" stroke="#d4a853"/>
+  <text x="340" y="687" fill="#fff" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3" text-anchor="middle">ADD YOUR PHOTO</text>
+</svg>

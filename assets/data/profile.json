@@ -1,0 +1,65 @@
+{
+  "personal": {
+    "fullName": "[YOUR FULL NAME]",
+    "designation": "[YOUR DESIGNATION]",
+    "department": "Department of Civil Engineering",
+    "institution": "[YOUR INSTITUTION]",
+    "location": "[CITY, COUNTRY]",
+    "email": "[YOUR EMAIL]",
+    "photo": "assets/images/profile-placeholder.svg",
+    "introduction": "[Write a concise professional introduction: your role, academic focus, and the contribution you hope to make.]",
+    "biography": "[Add your biography: academic background, professional journey, teaching philosophy, research interests, areas of expertise, and academic objectives.]",
+    "expertise": [],
+    "contactIntroduction": "[Invite students, researchers, institutions, and collaborators to connect.]",
+    "institutionAddress": "[YOUR INSTITUTION], [DEPARTMENT], [ADDRESS]",
+    "social": {
+      "LinkedIn": "",
+      "Google Scholar": "",
+      "ORCID": "",
+      "ResearchGate": "",
+      "GitHub": ""
+    }
+  },
+  "education": [],
+  "experience": [],
+  "teaching": {
+    "Structural Engineering": [],
+    "Geotechnical Engineering": [],
+    "Transportation Engineering": [],
+    "Environmental Engineering": [],
+    "Water Resources Engineering": [],
+    "Construction Management": [],
+    "Surveying and Geomatics": [],
+    "Basic Civil Engineering": []
+  },
+  "research": {
+    "statement": "[Add a short statement describing your research direction, methods, and intended impact.]",
+    "interests": [
+      { "title": "[Structural Engineering]", "description": "[Keep only if this is a genuine research interest; otherwise replace or remove.]" },
+      { "title": "[Sustainable Construction Materials]", "description": "[Keep only if this is a genuine research interest; otherwise replace or remove.]" },
+      { "title": "[Concrete Technology]", "description": "[Keep only if this is a genuine research interest; otherwise replace or remove.]" },
+      { "title": "[Geotechnical Engineering]", "description": "[Keep only if this is a genuine research interest; otherwise replace or remove.]" },
+      { "title": "[Environmental Sustainability]", "description": "[Keep only if this is a genuine research interest; otherwise replace or remove.]" },
+      { "title": "[Transportation Engineering]", "description": "[Keep only if this is a genuine research interest; otherwise replace or remove.]" },
+      { "title": "[Construction Materials]", "description": "[Keep only if this is a genuine research interest; otherwise replace or remove.]" },
+      { "title": "[Infrastructure Development]", "description": "[Keep only if this is a genuine research interest; otherwise replace or remove.]" }
+    ]
+  },
+  "publicationCategories": [
+    "International Journal Publications",
+    "National Journal Publications",
+    "International Conference Papers",
+    "National Conference Papers",
+    "Book Chapters",
+    "Books"
+  ],
+  "publications": [],
+  "conferences": [],
+  "workshops": [],
+  "skills": [],
+  "certifications": [],
+  "achievements": [],
+  "projects": [],
+  "memberships": [],
+  "gallery": []
+}
